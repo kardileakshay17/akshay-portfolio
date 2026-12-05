@@ -1,5 +1,10 @@
 # Akshay Kardile — Portfolio
 
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Akshay%20Kardile-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/akshay-kardile)
+[![Live Portfolio](https://img.shields.io/badge/Live%20Portfolio-Visit-FFB347?style=for-the-badge&logo=netlify&logoColor=white)](https://akshay-kardile-portfolio.netlify.app)
+[![GitHub](https://img.shields.io/badge/GitHub-kardileakshay17-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/kardileakshay17)
+[![Email](https://img.shields.io/badge/Email-kardileakshay17%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:kardileakshay17@gmail.com)
+
 Personal portfolio website for **Akshay Shivaji Kardile**, a Full Stack Python Developer based in Pune, India.
 Built with **React 18 + Vite**, **Bootstrap 5** and a **three.js** animated background.
 
