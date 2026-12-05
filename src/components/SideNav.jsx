@@ -7,7 +7,6 @@ const items = [
   { id: "experience", label: "Experience" },
   { id: "work", label: "Work" },
   { id: "education", label: "Education" },
-  { id: "linkedin", label: "LinkedIn" },
   { id: "contact", label: "Contact" },
 ];
 const SECTION_IDS = items.map((item) => item.id);

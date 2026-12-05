@@ -4,7 +4,7 @@ import { FiSun, FiMoon, FiDownload, FiMenu, FiX } from "react-icons/fi";
 import { profile } from "../data";
 import useScrollSpy from "../hooks/useScrollSpy";
 
-const links = ["About", "Skills", "Experience", "Work", "Education", "LinkedIn", "Contact"];
+const links = ["About", "Skills", "Experience", "Work", "Education", "Contact"];
 const SECTION_IDS = ["home", ...links.map((link) => link.toLowerCase())];
 
 export default function Navbar({ theme, toggleTheme }) {
