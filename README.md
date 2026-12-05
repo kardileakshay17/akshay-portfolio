@@ -3,6 +3,8 @@
 Personal portfolio website for **Akshay Shivaji Kardile**, a Full Stack Python Developer based in Pune, India.
 Built with **React 18 + Vite**, **Bootstrap 5** and a **three.js** animated background.
 
+![Akshay Kardile — Portfolio preview](docs/preview.jpg)
+
 ## Live demo
 
 | Platform | URL |
