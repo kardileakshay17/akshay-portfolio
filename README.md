@@ -10,6 +10,20 @@ Built with **React 18 + Vite**, **Bootstrap 5** and a **three.js** animated back
 | **Netlify (primary)** | https://akshay-kardile-portfolio.netlify.app |
 | **GitHub Pages** | https://kardileakshay17.github.io/akshay-portfolio/ |
 
+## Preview
+
+<p align="center">
+  <a href="https://akshay-kardile-portfolio.netlify.app">
+    <img src="docs/preview-desktop.png" alt="Desktop preview of Akshay Kardile's portfolio" width="100%" />
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://akshay-kardile-portfolio.netlify.app">
+    <img src="docs/preview-mobile.png" alt="Mobile preview of Akshay Kardile's portfolio" width="300" />
+  </a>
+</p>
+
 ## About the project
 
 A single-page portfolio that presents my experience building end-to-end web
