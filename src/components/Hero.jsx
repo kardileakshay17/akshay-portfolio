@@ -4,7 +4,7 @@ import { profile } from "../data";
 import SceneBackdrop from "./SceneBackdrop";
 
 export default function Hero({ theme }) {
-  const chips = ["React.js", "JavaScript", "Django", "Bootstrap"];
+  const chips = ["Python","Django","React.js","OpenAI"];
 
   return (
     <section id="home" className="hero">
