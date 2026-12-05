@@ -5,7 +5,7 @@ Built with React.js, Bootstrap and a three.js animated background.
 
 ## Live site
 
-- **Netlify:** https://akshaykardile.netlify.app
+- **Netlify:** https://akshay-kardile-portfolio.netlify.app
 - **GitHub Pages:** https://kardileakshay17.github.io/akshay-portfolio/
 
 ## Live sections
