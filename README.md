@@ -3,6 +3,11 @@
 Personal portfolio website for **Akshay Shivaji Kardile**, a Full Stack Python Developer.
 Built with React.js, Bootstrap and a three.js animated background.
 
+## Live site
+
+- **Netlify:** https://akshaykardile.netlify.app
+- **GitHub Pages:** https://kardileakshay17.github.io/akshay-portfolio/
+
 ## Live sections
 
 - **Hero** — intro, animated blob portrait, stats, resume download
