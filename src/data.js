@@ -1,12 +1,15 @@
 // Step 4: All your resume content lives in one file.
 // Edit the values here and the whole website updates automatically.
 
+// BASE_URL keeps asset paths correct both locally ("/") and on GitHub Pages ("/akshay-portfolio/").
+const base = import.meta.env.BASE_URL;
+
 export const profile = {
   brand: "akshay.dev",
   name: "Akshay Shivaji Kardile",
   initials: "AK",
   // Portrait with the cafe background, shown inside the blob avatar.
-  photo: "/photo-cafe.jpg",
+  photo: `${base}photo-cafe.jpg`,
   availability: "OPEN TO NEW OPPORTUNITIES",
   location: "Pune, India",
   heroTitleTop: "Hi, I'm Akshay. I build",
@@ -30,7 +33,7 @@ export const profile = {
   phone: "+91-9112303523",
   linkedin: "https://www.linkedin.com/in/akshay-kardile",
   github: "https://github.com/kardileakshay17",
-  resumeFile: "/resume.pdf",
+  resumeFile: `${base}resume.pdf`,
 };
 
 export const skillGroups = [
