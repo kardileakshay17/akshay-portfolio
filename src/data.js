@@ -36,6 +36,21 @@ export const profile = {
   resumeFile: `${base}resume.pdf`,
 };
 
+// Details shown in the LinkedIn section
+export const linkedin = {
+  url: "https://www.linkedin.com/in/akshay-kardile",
+  headline: "Full Stack Python Developer | Django · DRF · React.js · MySQL",
+  summary:
+    "I build end-to-end web applications — responsive React interfaces backed by Django REST APIs and MySQL. I'm open to Full Stack and Python Developer roles in Pune or remote, and always happy to connect with teams building useful products.",
+  focus: ["Django & DRF", "React.js", "REST APIs", "MySQL", "OpenAI API"],
+  highlights: [
+    { label: "Role", value: "Full Stack Python Developer" },
+    { label: "Experience", value: "1 year · Anyatam Adhyayan" },
+    { label: "Location", value: "Pune, India" },
+    { label: "Open to", value: "Full Stack / Python roles" },
+  ],
+};
+
 export const skillGroups = [
   {
     icon: "code",

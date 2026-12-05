@@ -43,6 +43,7 @@ scroll-based navigation with a right-side dot menu.
 - **Experience** — backend / full-stack work history
 - **Work** — selected projects (SmartFinance AI, Aayafily)
 - **Education**
+- **LinkedIn** — profile summary, role highlights and a connect button
 - **Contact** — message form + direct email link
 
 ## Tech stack

@@ -9,6 +9,7 @@ import Skills from "./components/Skills.jsx";
 import Experience from "./components/Experience.jsx";
 import Work from "./components/Work.jsx";
 import Education from "./components/Education.jsx";
+import LinkedInSection from "./components/LinkedInSection.jsx";
 import Contact from "./components/Contact.jsx";
 import { profile } from "./data.js";
 
@@ -45,6 +46,7 @@ export default function App() {
         <Experience />
         <Work />
         <Education />
+        <LinkedInSection />
         <Contact theme={theme} />
       </main>
       <footer className="site-footer">
